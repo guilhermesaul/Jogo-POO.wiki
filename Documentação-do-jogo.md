@@ -3,7 +3,7 @@
 ## 1. Visão Geral  
 **Tecnologia Utilizada:** Python + Pygame  
 **Descrição:** Desenvolvimento de um jogo que combina mecânicas de simulação de vida (inspirado em *Stardew Valley*) e elementos de ação e aventura com temática apocalíptica (inspirado em *The Last of Us*), utilizando a biblioteca Pygame para renderização gráfica e mecânicas de jogo.  
-**Objetivo:** Criar um jogo onde o jogador lida com um ambiente pós-apocalíptico, incluindo sobrevivência, exploração e combate.
+**Objetivo:** Criar um jogo onde o jogador lida com um ambiente pós-apocalíptico, passando por 5 níveis (cidades) sobrevivendo, explorando e combatendo os inimigos.
 
 ---
 
@@ -17,17 +17,14 @@ O jogo combina elementos de *simulação de vida* e *sobrevivência*. O jogador 
 ### 2.1 Funcionalidades Principais  
 
 #### Motor do Jogo:
-- **Gerenciamento da fazenda:** Plantio, cultivo e colheita de plantas, bem como cuidado com animais.
-- **Exploração e combate:** O jogador pode explorar áreas externas, coletar recursos e enfrentar inimigos.
-- **Sistema de recursos:** Gerenciamento de recursos para construção de itens, armas e defesa.
-- **Sistema de missões:** Missões principais e secundárias, incluindo tarefas de sobrevivência, construção e exploração.
-- **Relações com NPCs:** Interações com personagens não jogáveis (NPCs), podendo construir amizades ou rivalidades.
+- **Exploração e combate:** O jogador pode explorar áreas urbanas, coletar recursos e enfrentar inimigos.
+- **Sistema de recursos:** Gerenciamento de recursos para sobrevivência, armas e defesa.
 
 #### Interface Gráfica:
-- **Renderização do mundo:** Mapas com áreas de fazenda e zonas de exploração.
-- **Exibição de recursos e status:** Mostra ao jogador seus recursos (alimentos, itens, saúde) e o status de suas plantações e animais.
-- **Cenas de combate e exploração:** Áreas específicas para combate, com visão em terceira pessoa.
-- **Tela de pausa e menu:** Opções para salvar o jogo, acessar inventário, e ajustar configurações.
+- **Renderização do mundo:** Mapas com áreas de urbanas e locais de exploração.
+- **Exibição de recursos e status:** Mostra ao jogador seus recursos (itens, fome, sede e saúde).
+- **Cenas de combate e exploração:** Áreas específicas para combate, com visão panorâmica.
+- **Tela de pausa e menu:** acessar inventário, e ajustar configurações.
 
 #### Extras:
 - **Mecânicas de sobrevivência:** Necessidade de gerenciar comida, água e saúde.
