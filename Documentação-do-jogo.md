@@ -9,7 +9,7 @@
 
 ## 2. Descrição Detalhada do Projeto
 
-### O que é o Jogo?  
+### O que é o Deadlylight?  
 O jogo combina elementos de *simulação de vida* e *sobrevivência*. O jogador precisa enfrentar desafios de um mundo devastado por uma catástrofe. Há exploração de áreas abandonadas, coleta de recursos, e combate contra inimigos.
 
 ---
@@ -21,20 +21,24 @@ O jogo combina elementos de *simulação de vida* e *sobrevivência*. O jogador 
 - **Sistema de recursos:** Gerenciamento de recursos para sobrevivência, armas e defesa.
 
 #### Interface Gráfica:
-- **Renderização do mundo:** Mapas com áreas de urbanas e locais de exploração.
+- **Renderização do mundo:** Mapas com áreas urbanas e locais de exploração.
 - **Exibição de recursos e status:** Mostra ao jogador seus recursos (itens, fome, sede e saúde).
 - **Cenas de combate e exploração:** Áreas específicas para combate, com visão panorâmica.
 - **Tela de pausa e menu:** acessar inventário, e ajustar configurações.
 
 #### Extras:
 - **Mecânicas de sobrevivência:** Necessidade de gerenciar comida, água e saúde.
-- **Efeitos sonoros e música ambiental:** Sons de combate, interação com NPCs, ambiente de fazenda e momentos de tensão.
-- **Sistema de evolução de personagem:** Habilidades que podem ser melhoradas com o tempo, como coleta, combate e construção.
+- **Efeitos sonoros e música ambiental:** Sons de combate e momentos de tensão.
+- **Sistema de evolução de personagem:** Habilidades que podem ser melhoradas com o tempo, como saúde, dano, velocidade e resistência.
 
 ---
 
 ### 2.2 Arquitetura do Código
-
+`Deadlylight/
+│
+│
+│
+│`
 
 ---
 
