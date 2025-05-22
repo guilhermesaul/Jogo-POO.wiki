@@ -34,12 +34,32 @@ O jogo combina elementos de *simulação de vida* e *sobrevivência*. O jogador 
 ---
 
 ### 2.2 Arquitetura do Código
-`Deadlylight/
-│
-│
-│
-│`
 
+```
+Deadlylight/
+├── main.py              # Ponto de entrada do jogo
+├── player.py            # Classe do jogador e interações
+├── voice.py             # Comando de voz
+├── enemies/             # Inimigos e infectados
+│   ├── base.py          # Classe base de inimigos (saúde, dano, velocidade e etc)
+│   ├── infected.py      # Tipos de infectados 
+│   └── ai.py            # Lógica de IA (se for precisar)
+├── items/               # Sistema de inventário
+│   ├── weapons.py       # Armas e munições
+│   ├── supplies.py      # Suprimentos (kits médicos, comida, água)
+├── ui/                  # Interface do usuário
+│   ├── render.py        # Renderização gráfica (Pygame)
+│   ├── hud.py           # HUD (vida, munição, inventário e etc)
+│   └── sounds.py        # Gerenciamento de áudio
+├── utils/               # Funções auxiliares
+│   ├── config.py        # Constantes (armazenamento das cores e tamanhos)
+│   └── save.py          # Salvamento do jogo
+├── data/                # Recursos externos
+│   ├── savegame.json    # Arquivos de salvamento irão aqui
+│   ├── maps/            # Mapas das cidades
+│   ├── images/          # Sprites, tiles
+│   └── sounds/          # Efeitos sonoros e músicas
+```
 ---
 
 ## 3. Etapas de Entrega (Cronograma Detalhado)
