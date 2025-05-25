@@ -95,4 +95,8 @@ Deadlylight/
 
 ## 4. Requisitos Técnicos
 
-### Exemplo de dependências (`requirements.txt`)
+### 4.1 Exemplo de dependências (`requirements.txt`)
+```
+Python 3.12.10
+Pygame 2.6.1
+```
