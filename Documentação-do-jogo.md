@@ -10,10 +10,11 @@
 ## 2. Descrição Detalhada do Projeto
 
 ### O que é o Deadlylight?  
-O jogo combina elementos de *simulação de vida* e *sobrevivência*. O jogador precisa enfrentar desafios de um mundo devastado por uma catástrofe. Há exploração de áreas abandonadas, coleta de recursos, e combate contra inimigos.  
+**Deadlylight** é um jogo 2D com visão lateral, tipo o jogo do Mario. Seu gênero principal é de sobrevivência, onde se passa em um mundo pós-apocalíptico destruído por uma infecção que infectou todos os outros humanos, transformando eles em **infectados**.
+O jogo combina elementos de simulação de vida e sobrevivência. Há exploração de áreas abandonadas, coleta de recursos e combate contra inimigos.
+O jogo será dividido em três fases; a cada fase, a dificuldade será aumentada e, ao final da terceira fase, haverá um boss que precisará ser derrotado para que o jogo possa ser concluído.
 
-**Curiosidade:** Você sabia que Deadlylight começou com uma ideia simples inspirada no jogo Stardew Valley?
-Mesmo sendo um jogo de fazenda e visual pacífico, foi dele que surgiu a inspiração inicial
+**Curiosidade:** Você sabia que Deadlylight começou com uma ideia simples inspirada no jogo Stardew Valley? Mesmo sendo um jogo de fazenda e visual pacífico, foi dele que surgiu a inspiração inicial.
 
 ---
 
