@@ -10,7 +10,10 @@
 ## 2. Descrição Detalhada do Projeto
 
 ### O que é o Deadlylight?  
-O jogo combina elementos de *simulação de vida* e *sobrevivência*. O jogador precisa enfrentar desafios de um mundo devastado por uma catástrofe. Há exploração de áreas abandonadas, coleta de recursos, e combate contra inimigos.
+O jogo combina elementos de *simulação de vida* e *sobrevivência*. O jogador precisa enfrentar desafios de um mundo devastado por uma catástrofe. Há exploração de áreas abandonadas, coleta de recursos, e combate contra inimigos.  
+
+**Curiosidade:** Você sabia que Deadlylight começou com uma ideia simples inspirada no jogo Stardew Valley?
+Mesmo sendo um jogo de fazenda e visual pacífico, foi dele que surgiu a inspiração inicial
 
 ---
 
