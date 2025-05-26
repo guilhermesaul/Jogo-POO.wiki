@@ -3,7 +3,7 @@
 ## 1. Visão Geral  
 **Tecnologia Utilizada:** Python + Pygame  
 **Descrição:** Desenvolvimento de um jogo que combina mecânicas de simulação de vida (inspirado em *Stardew Valley*) e elementos de ação e aventura com temática apocalíptica (inspirado em *The Last of Us*), utilizando a biblioteca Pygame para renderização gráfica e mecânicas de jogo.  
-**Objetivo:** Criar um jogo onde o jogador lida com um ambiente pós-apocalíptico, passando por 5 níveis (cidades) sobrevivendo, explorando e combatendo os inimigos.
+**Objetivo:** Criar um jogo onde o jogador lida com um ambiente pós-apocalíptico, passando por 3 níveis (cidades) sobrevivendo, explorando e combatendo os inimigos.
 
 ---
 
@@ -22,19 +22,17 @@ O jogo será dividido em três fases; a cada fase, a dificuldade será aumentada
 
 #### Motor do Jogo:
 - **Exploração e combate:** O jogador pode explorar áreas urbanas, coletar recursos e enfrentar inimigos.
-- **Sistema de recursos:** Gerenciamento de recursos para sobrevivência, armas e defesa.
+- **Sistema de recursos:** Gerenciamento de recursos para sobrevivência.
 
 #### Interface Gráfica:
-- **Renderização do mundo:** Mapas com áreas urbanas e locais de exploração.
+- **Renderização do mundo:** Mapa com áreas urbanas e locais de exploração.
 - **Exibição de recursos e status:** Mostra ao jogador seus recursos (itens, fome, sede e saúde).
-- **Cenas de combate e exploração:** Áreas específicas para combate, com visão panorâmica.
+- **Cenas de combate e exploração:** Áreas específicas para combate, com visão lateral.
 - **Tela de pausa e menu:** acessar inventário, e ajustar configurações.
 
 #### Extras:
 - **Mecânicas de sobrevivência:** Necessidade de gerenciar comida, água e saúde.
 - **Efeitos sonoros e música ambiental:** Sons de combate e momentos de tensão.
-- **Sistema de evolução de personagem:** Habilidades que podem ser melhoradas com o tempo, como saúde, dano, velocidade e resistência.
-
 ---
 
 ### 2.2 Arquitetura do Código
@@ -68,28 +66,48 @@ Deadlylight/
 
 ## 3. Etapas de Entrega (Cronograma Detalhado)
 
-### Etapa 1: Protótipo Básico (Semana 1-2)
-- Configuração do ambiente (Python 3.10+, Pygame 2.5+).
-- Estrutura inicial do projeto (módulos principais).
-- Implementação da mecânica básica de fazenda (plantio, colheita).
-- Exibição da interface gráfica inicial (mapa, recursos).
+### Etapa 1: Protótipo Básico (Mês 1)
+- Criação da estrutura dos arquivos.
+- Implementação de um background.
+- Adicionar personagem ao mapa e a movimentação.
+- Criação de artes (caso seja necessário).
 
-### Etapa 2: Lógica de Sobrevivência e Exploração (Semana 3-4)
-- Implementação de combate básico e inimigos.
-- Sistema de exploração e coleta de recursos.
-- Implementação do sistema de missões.
-- Interações básicas com NPCs.
+### Etapa 2: Ambiente e HUD Inicial (Mês 2)
+- Adição de menu (pause, som e sair).
+- Adicionar ao menos uma arma.
+- Começar a fazer o HUD (saúde, fome, sede, arma e munição).
+- Adicionar colisão e gravidade ao personagem.
+- Criação de artes (caso seja necessário).
 
-### Etapa 3: Polimento e Missões Avançadas (Semana 5)
-- Missões principais e secundárias com foco na história.
-- Evolução do personagem (habilidades).
-- Ajustes de combate e mecânicas de sobrevivência.
-- Efeitos sonoros e música de fundo.
+### Etapa 3: Expansão de Mundo e Interfaces (Mês 3)
+- Finalização do HUD.
+- Adição de ao menos uma cidade.
+- Adição de infectados.
+- Adição de interface de loja.
+- Criação de artes (caso seja necessário).
 
-### Etapa 4: Testes e Entrega Final (Semana 6)
-- Testes de usabilidade e feedback.
-- Correção de bugs (ex.: otimização do combate).
-- Documentação final (README.md e comentários no código).
+### Etapa 4: Conteúdo e Mecânicas Avançadas (Mês 4)
+- Adição de mais itens.
+- Adição de cidade(s) adicionais.
+- Adição de infectados + boss final.
+- Adição do inventário.
+- Adição de autosave no jogo.
+- Criação de artes (caso seja necessário).
+
+### Etapa 5: Funcionalidades Extras (Mês 5)
+- Adição de cidade(s).
+- Adição de infectados + boss final.
+- Implementação do comando de voz.
+- Implementação do easter egg.
+- Criação de artes (caso seja necessário).
+
+### Etapa 6: Polimento e Testes Finais (Mês 6)
+- Refinamento e otimização do comando de voz.
+- Ajustes finais no easter egg.
+- Correção de bugs.
+- Testes em geral (jogabilidade, performance, usabilidade).
+- Criação de artes finais (caso seja necessário).
+
 
 ---
 
