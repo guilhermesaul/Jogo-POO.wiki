@@ -116,7 +116,7 @@ Deadlylight/
 ## 4. Requisitos Técnicos
 
 ### 4.1 Dependências
-Essas são as bibliotecas necessárias para o funcionamento do jogo em Python:
+Versões necessárias para o funcionamento do jogo em Python:
 ```
 Python 3.12.10
 Pygame 2.6.1
