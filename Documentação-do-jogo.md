@@ -2,15 +2,15 @@
 
 ## 1. Visão Geral  
 **Tecnologia Utilizada:** Python + Pygame  
-**Descrição:** Desenvolvimento de um jogo que combina mecânicas de simulação de vida (inspirado em *Stardew Valley*) e elementos de ação e aventura com temática apocalíptica (inspirado em *The Last of Us*), utilizando a biblioteca Pygame para renderização gráfica e mecânicas de jogo.  
-**Objetivo:** Criar um jogo onde o jogador lida com um ambiente pós-apocalíptico, passando por 3 níveis (cidades) sobrevivendo, explorando e combatendo os inimigos.
+**Descrição:** Desenvolvimento de um jogo que combina mecânicas de simulação de vida (inspirado em Stardew Valley) e elementos de ação e aventura com temática apocalíptica (inspirado em The Last of Us), utilizando a biblioteca Pygame para renderização gráfica e mecânicas de jogo.  
+**Objetivo:** Criar um jogo onde o jogador lida com um ambiente pós-apocalíptico, passando por 3 cidades (fases) sobrevivendo, explorando e combatendo os inimigos.
 
 ---
 
 ## 2. Descrição Detalhada do Projeto
 
 ### O que é o Deadlylight?  
-**Deadlylight** é um jogo 2D com visão lateral, tipo o jogo do Mario. Seu gênero principal é de sobrevivência, onde se passa em um mundo pós-apocalíptico destruído por uma infecção que infectou todos os outros humanos, transformando eles em **infectados**.
+**Deadlylight** é um jogo 2D com visão lateral, tipo o jogo do Mario. Seu gênero principal é de sobrevivência, onde se passa em um mundo pós-apocalíptico destruído por uma infecção que infectou todos os outros humanos, transformando eles em infectados.
 O jogo combina elementos de simulação de vida e sobrevivência. Há exploração de áreas abandonadas, coleta de recursos e combate contra inimigos.
 O jogo será dividido em três fases; a cada fase, a dificuldade será aumentada e, ao final da terceira fase, haverá um boss que precisará ser derrotado para que o jogo possa ser concluído.
 
@@ -21,14 +21,16 @@ O jogo será dividido em três fases; a cada fase, a dificuldade será aumentada
 ### 2.1 Funcionalidades Principais  
 
 #### Motor do Jogo:
-- **Exploração e combate:** O jogador pode explorar áreas urbanas, coletar recursos e enfrentar inimigos.
+- **Exploração:** O jogador pode explorar áreas urbanas e coletar recursos.
 - **Sistema de recursos:** Gerenciamento de recursos para sobrevivência.
+- **Sistema de combate:** O jogador irá enfrentar os infectados com armas              
+
 
 #### Interface Gráfica:
 - **Renderização do mundo:** Mapa com áreas urbanas e locais de exploração.
-- **Exibição de recursos e status:** Mostra ao jogador seus recursos (itens, fome, sede e saúde).
+- **Exibição de recursos e status:** Mostra ao jogador seus recursos (inventário, itens, munição, armas, fome, sede e saúde).
 - **Cenas de combate e exploração:** Áreas específicas para combate, com visão lateral.
-- **Tela de pausa e menu:** acessar inventário, e ajustar configurações.
+- **Tela de menu:** Ajustar configurações.
 
 #### Extras:
 - **Mecânicas de sobrevivência:** Necessidade de gerenciar comida, água e saúde.
@@ -88,7 +90,7 @@ Deadlylight/
 
 ### Etapa 4: Conteúdo e Mecânicas Avançadas (Mês 4)
 - Adição de mais itens.
-- Adição de cidade(s) adicionais.
+- Adição de cidade(s).
 - Adição de infectados + boss final.
 - Adição do inventário.
 - Adição de autosave no jogo.
@@ -102,7 +104,7 @@ Deadlylight/
 - Criação de artes (caso seja necessário).
 
 ### Etapa 6: Polimento e Testes Finais (Mês 6)
-- Refinamento e otimização do comando de voz.
+- Implementação do comando de voz.
 - Ajustes finais no easter egg.
 - Correção de bugs.
 - Testes em geral (jogabilidade, performance, usabilidade).
@@ -113,7 +115,8 @@ Deadlylight/
 
 ## 4. Requisitos Técnicos
 
-### 4.1 Exemplo de dependências (`requirements.txt`)
+### 4.1 Dependências
+Essas são as bibliotecas necessárias para o funcionamento do jogo em Python:
 ```
 Python 3.12.10
 Pygame 2.6.1
