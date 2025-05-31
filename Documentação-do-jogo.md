@@ -1,4 +1,4 @@
-# Documentação do Projeto: Stardew Valley + The Last of Us em Python com Pygame
+# Documentação do Projeto: Deadlylight em Python com Pygame
 
 ## 1. Visão Geral  
 **Tecnologia Utilizada:** Python + Pygame  
@@ -78,11 +78,12 @@ Deadlylight/
 - Adição de menu (pause, som e sair).
 - Adicionar ao menos uma arma.
 - Começar a fazer o HUD (saúde, fome, sede, arma e munição).
-- Adicionar colisão e gravidade ao personagem.
+- Adicionar colisão ao personagem.
 - Criação de artes (caso seja necessário).
 
 ### Etapa 3: Expansão de Mundo e Interfaces (Mês 3)
 - Finalização do HUD.
+- Adição de itens (kit medico, comida, água).
 - Adição de ao menos uma cidade.
 - Adição de infectados.
 - Adição de interface de loja.
