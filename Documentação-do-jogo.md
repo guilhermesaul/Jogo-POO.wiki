@@ -97,7 +97,7 @@ Deadlylight/
 - Adição de autosave no jogo.
 - Criação de artes (caso seja necessário).
 
-### Etapa 5: Funcionalidades Extras (Mês 5)
+### Etapa 5: Funcionalidades Necessárias (Mês 5)
 - Adição de cidade(s).
 - Adição de infectados + boss final.
 - Implementação do comando de voz.
@@ -105,7 +105,7 @@ Deadlylight/
 - Criação de artes (caso seja necessário).
 
 ### Etapa 6: Polimento e Testes Finais (Mês 6)
-- Implementação do comando de voz.
+- Melhorar o comando de voz.
 - Ajustes finais no easter egg.
 - Correção de bugs.
 - Testes em geral (jogabilidade, performance, usabilidade).
