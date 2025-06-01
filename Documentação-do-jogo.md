@@ -54,7 +54,8 @@ Deadlylight/
 ├── ui/                  # Interface do usuário
 │   ├── render.py        # Renderização gráfica (Pygame)
 │   ├── hud.py           # HUD (vida, munição, inventário e etc)
-│   └── sounds.py        # Gerenciamento de áudio
+│   ├── sounds.py        # Gerenciamento de áudio
+│   └── menus.py         # Gerenciar opções (pause, som, salvar e sair)
 ├── utils/               # Funções auxiliares
 │   ├── config.py        # Constantes (armazenamento das cores e tamanhos)
 │   └── save.py          # Salvamento do jogo
@@ -75,7 +76,7 @@ Deadlylight/
 - Criação de artes (caso seja necessário).
 
 ### Etapa 2: Ambiente e HUD Inicial (Mês 2)
-- Adição de menu (pause, som e sair).
+- Adição de menu (pause, som, salvar e sair).
 - Adicionar ao menos uma arma.
 - Começar a fazer o HUD (saúde, fome, sede, arma e munição).
 - Adicionar colisão ao personagem.
@@ -87,6 +88,7 @@ Deadlylight/
 - Adição de ao menos uma cidade.
 - Adição de infectados.
 - Adição de interface de loja.
+- Adição de salvamento manual.
 - Criação de artes (caso seja necessário).
 
 ### Etapa 4: Conteúdo e Mecânicas Avançadas (Mês 4)
@@ -94,7 +96,6 @@ Deadlylight/
 - Adição de cidade(s).
 - Adição de infectados + boss final.
 - Adição do inventário.
-- Adição de autosave no jogo.
 - Criação de artes (caso seja necessário).
 
 ### Etapa 5: Funcionalidades Necessárias (Mês 5)
