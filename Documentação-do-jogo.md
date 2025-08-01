@@ -43,27 +43,36 @@ O jogo será dividido em três fases; a cada fase, a dificuldade será aumentada
 Deadlylight/
 ├── main.py              # Ponto de entrada do jogo
 ├── player.py            # Classe do jogador e interações
-├── voice.py             # Comando de voz
-├── enemies/             # Inimigos e infectados
-│   ├── base.py          # Classe base de inimigos (saúde, dano, velocidade e etc)
-│   ├── infected.py      # Tipos de infectados 
-│   └── ai.py            # Lógica de IA (se for precisar)
-├── items/               # Sistema de inventário
-│   ├── weapons.py       # Armas e munições
-│   ├── supplies.py      # Suprimentos (kits médicos, comida, água)
 ├── ui/                  # Interface do usuário
-│   ├── render.py        # Renderização gráfica (Pygame)
-│   ├── hud.py           # HUD (vida, munição, inventário e etc)
-│   ├── sounds.py        # Gerenciamento de áudio
-│   └── menus.py         # Gerenciar opções (pause, som, salvar e sair)
+│   ├── hud.py           # HUD (vida, munição, inventário, etc)
+│   └── menus.py         # Menus (pause, salvar, sair)
 ├── utils/               # Funções auxiliares
-│   ├── config.py        # Constantes (armazenamento das cores e tamanhos)
-│   └── save.py          # Salvamento do jogo
-├── data/                # Recursos externos
-│   ├── savegame.json    # Arquivos de salvamento irão aqui
-│   ├── maps/            # Mapas das cidades
-│   ├── images/          # Sprites, tiles
-│   └── sounds/          # Efeitos sonoros e músicas
+│   └── config.py        # Constantes (cores, fontes, tamanhos)
+└── data/                # Recursos externos
+    └── images/          # Sprites e HUDs
+        ├── background.png
+        ├── glock.png
+        ├── animacao_andar/
+        │   ├── andar_direita1.png
+        │   ├── andar_direita2.png
+        │   ├── andar_direita3.png
+        │   ├── andar_direita4.png
+        │   └── andar_direita5.png
+        ├── animacao_andar_glock/
+        │   ├── andando_direita_glock1.png
+        │   ├── andando_direita_glock2.png
+        │   ├── andando_direita_glock3.png
+        │   ├── andando_direita_glock4.png
+        │   └── andando_direita_glock5.png
+        │   ├── andando_esquerda_glock1.png
+        │   ├── andando_esquerda_glock2.png
+        │   ├── andando_esquerda_glock3.png
+        │   ├── andando_esquerda_glock4.png
+        │   └── andando_esquerda_glock5.png
+        └── hud/
+            ├── coracao1.png
+            ├── fome1.png
+            └── sede1.png
 ```
 ---
 
